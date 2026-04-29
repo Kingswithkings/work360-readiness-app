@@ -1,0 +1,12 @@
+.streamlit/
+.env
+.venv/
+__pycache__/
+*.save
+*.bak
+*.tmp
+work360_assessments.db.streamlit/secrets.toml
+work360_assessments.db
+__pycache__/
+.venv/
+.env
